@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="resetQuiz()">
+
+    <!-- GitHub Repo: https://github.com/yourusername/word-quiz -->
+
+    <h1>Question 1</h1>
+    <p>What does "abundant" mean?</p>
+
+    <label for="answer">Your Answer:</label>
+    <input type="text" id="answer" name="answer">
+
+    <button type="button"
+        onclick="checkAnswer('plentiful', 'Existing in large quantities', 'question2.html')">
+        Submit
+    </button>
+
+    <span id="feedback"></span>
+
+    <script src="script.js"></script>
+</body>
+</html>
